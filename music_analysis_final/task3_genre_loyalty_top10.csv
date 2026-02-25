@@ -1,0 +1,11 @@
+user_id,top_genre,total_plays,top_genre_plays,loyalty_score
+user_39,Hip-Hop,5,4,0.8
+user_75,Jazz,4,3,0.75
+user_28,Classical,6,4,0.6666666666666666
+user_30,Classical,6,4,0.6666666666666666
+user_68,Classical,8,5,0.625
+user_33,Classical,5,3,0.6
+user_96,Classical,5,3,0.6
+user_52,Classical,9,5,0.5555555555555556
+user_81,Jazz,11,6,0.5454545454545454
+user_36,Jazz,10,5,0.5
